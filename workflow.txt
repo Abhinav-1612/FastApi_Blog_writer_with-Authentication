@@ -1,0 +1,144 @@
+
+1. SIGNUP
+---------------------
+
+React
+↓
+POST /signup
+↓
+schemas.py
+↓
+Validate Data
+↓
+auth.py
+↓
+Check Email Exists?
+↓
+Hash Password
+↓
+models.py
+↓
+Create User Object
+↓
+database.py
+↓
+Commit to SQLite
+↓
+Return User
+
+
+2. LOGIN
+-------------------------
+React
+↓
+POST /login
+↓
+Validate Data
+↓
+Find User
+↓
+Compare Password
+↓
+utils.py
+↓
+Create JWT Token
+↓
+Return Token
+↓
+React Stores Token
+
+3. CREATE POST
+------------------------------------
+React
+↓
+Authorization:
+Bearer Token
+↓
+posts.py
+↓
+get_current_user()
+↓
+Decode JWT
+↓
+Find User
+↓
+current_user
+↓
+Create Post
+↓
+Save Database
+↓
+Return Post
+
+4. GET POSTS
+-----------------------------------
+React
+↓
+GET /posts
+↓
+Database
+↓
+Relationship()
+↓
+Owner Name Added
+↓
+Return All Posts
+
+5. UPDATE POST
+──────────────────────────────────────
+
+React
+
+↓
+
+PUT /posts/5
+
+↓
+
+Verify JWT
+
+↓
+
+Is Current User Owner?
+
+↓
+
+YES
+
+↓
+
+Update
+
+↓
+
+Commit
+
+
+6. DELETE POST
+──────────────────────────────────────
+
+React
+
+↓
+
+DELETE /posts/5
+
+↓
+
+Verify JWT
+
+↓
+
+Owner Check
+
+↓
+
+Delete
+
+↓
+
+Commit
+
+↓
+
+Success
